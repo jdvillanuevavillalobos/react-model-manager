@@ -1,0 +1,79 @@
+{
+  "name": "@telcomdataperu/zeus-react-model-manager",
+  "version": "1.0.1",
+  "description": "React Model Manager for Microfrontends with OpenUI5-style API - Part of ZEUS Platform by TelcomdataPeru",
+  "type": "module",
+  "main": "dist/index.umd.js",
+  "module": "dist/index.esm.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.esm.js",
+      "require": "./dist/index.umd.js",
+      "default": "./dist/index.esm.js"
+    }
+  },
+  "sideEffects": false,
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "build": "vite build",
+    "build:tsc": "tsc",
+    "build:clean": "rimraf dist && vite build",
+    "build:watch": "vite build --watch",
+    "dev": "vite",
+    "dev:tsc": "tsc --watch",
+    "clean": "rimraf dist",
+    "test:dev": "tsx test/basic.test.ts",
+    "test": "vitest",
+    "preview": "vite preview",
+    "lint": "eslint src --ext .ts,.tsx",
+    "format": "prettier --write src",
+    "prepublishOnly": "npm run build:clean"
+  },
+  "keywords": [
+    "react",
+    "models",
+    "microfrontend",
+    "openui5",
+    "ui5",
+    "reactive",
+    "state-management",
+    "typescript",
+    "enterprise",
+    "zeus",
+    "telcomdataperu"
+  ],
+  "author": "José David Villanueva Villalobos <jdvillanuevavillalobos@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jdvillanuevavillalobos/react-model-manager"
+  },
+  "bugs": {
+    "url": "https://github.com/jdvillanuevavillalobos/react-model-manager/issues"
+  },
+  "homepage": "https://github.com/jdvillanuevavillalobos/react-model-manager#readme",
+  "peerDependencies": {
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.2.0",
+    "@types/react": "^19.1.9",
+    "@types/react-dom": "^19.1.7",
+    "eslint": "^9.32.0",
+    "prettier": "^3.2.5",
+    "rimraf": "^6.0.1",
+    "tsx": "^4.20.3",
+    "typescript": "^5.9.2",
+    "vite": "^7.0.6",
+    "vite-plugin-dts": "^4.5.4",
+    "vitest": "^3.2.4"
+  }
+}
